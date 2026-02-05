@@ -1,0 +1,18 @@
+.orig
+*.pyc
+*.swp
+*.symcache
+.env
+
+/.cargo_home/
+/.idea/
+/.vs/
+/.vscode/
+
+# MacOS generated files
+.DS_Store
+.DS_Store?
+
+# Flamegraphs
+/flamebench*.svg
+/flamegraph*.svg

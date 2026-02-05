@@ -1,0 +1,20 @@
+{
+  "name": "@synitio/trycatch",
+  "version": "1.0.1",
+  "exports": "./mod.ts",
+  "publish": {
+    "include": [
+      "LICENSE.md",
+      "README.md",
+      "deno.json",
+      "mod.ts"
+    ]
+  },
+  "tasks": {
+    "test": "deno test",
+    "dev": "deno test --watch"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}
